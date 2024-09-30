@@ -143,6 +143,7 @@ Operating environment for the ERP System is as listed below.
    - Based on my role, I am redirected to the relevant dashboard (e.g., Admins to the admin panel, Sales Group to sales management).
    - If credentials are incorrect, an error message appears indicating login failure.
    - If it is my first time logging in after the admin created the account, I am asked to set up a password.
+   - If I forget my password, there is a "Forget Password" option. The admin can reset it, and I can set a new password during my next attempt.
 
 **3. Dashboard (Role-Based Access):**  
 
