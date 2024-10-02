@@ -232,6 +232,7 @@ Operating environment for the ERP System is as listed below.
    **Confirmation:**
    - The system shall support product categorization by season and brand.
    - Sellers can sort products based on season or brand for easier management.
+   - The system shall support season and brand-wise retrieval of product and order information
 
 **11. Warehouse Operations Management:**  
 
@@ -240,7 +241,6 @@ Operating environment for the ERP System is as listed below.
   **Confirmation:**
   - The product information will be saved and categorized by the system according to the warehouse where they are kept.
   - The system shall track product capacity for each warehouse.
-  - The orders will be shipped from the warehouse that is closest to the consumer, depending on their location.
   - When a customer places an order, the system will record and deliver information about the customer's and the warehouse's locations.
   - The system shall store shipment and purchase details for the company.
 
