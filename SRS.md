@@ -37,10 +37,10 @@
 
 | Revision | Date       | Author(s)             | Description                      |
 |----------|------------|-----------------------|----------------------------------|
-| 1.0      | 28-09-2024 |   Sharjil Khan        | Initial Draft                    |
-| 2.0      | 29-09-2024 | Tanvir Ahmed Khan     | Reviewed and Updated             |
-| 3.0      | 29-09-2024 | Tahsinul Haque Wrudra | Further Enhancements             |
-| 4.0      | 30-09-2024 | Mahir Shahriar Tamim  | Final Revision and Approval      |
+| 1.0      | 29-09-2024 |   Mahir Shahriar| Initial Draft                    |
+| 2.0      | 30-09-2024 | Tahsinul Haque Wrudra     | Reviewed and Updated             |
+| 3.0      | 02-10-2024 | Tanvir Ahmed Khan | Further Enhancements             |
+| 4.0      | 02-10-2024 | Sharjil Khan  | Final Revision and Approval      |
 
 ---
 
