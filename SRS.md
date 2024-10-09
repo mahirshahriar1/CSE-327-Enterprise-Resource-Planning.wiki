@@ -104,7 +104,7 @@ The system will serve multiple user classes, each with different roles and respo
 Operating environment for the ERP System is as listed below.
 • Operating system: Any kind of OS which supports browsing.
 • Database: PostgreSQL.
-• Platform: Golang, ReactJS Framework.
+• Platform: Golang, HTML, Vanilla CSS, JS.
 
 ## 2.4 Constraints
 - **Development timeline:**:  2 months.
