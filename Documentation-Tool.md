@@ -42,13 +42,3 @@ type Person struct {
 func (p *Person) GetName() string {
     return p.Name
 }
-
-## Generate Documentation
-To generate the documentation, run the following command in your terminal:
-**godoc -http :8080**
-
-## Access Documentation
-Open your web browser and navigate to **http://localhost:8080** to view your generated documentation. You can browse the packages, functions, and types defined in your Go code, making it easy to reference while developing.
-
-
-
