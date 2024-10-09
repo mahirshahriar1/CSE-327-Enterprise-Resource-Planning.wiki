@@ -11,9 +11,9 @@ GoDoc is a documentation tool and standard for documenting Go code, Golang. It e
 
 ## However, GoDoc also has some drawbacks:
 * **Basic Formatting**: GoDoc documentation is pretty basic, having very restricted advanced formatting—that is, complex tables and images.
-* **Comment Maintenance**: Like in JSDoc, comments have a tendency to get outdated due to their maintenance with every change in code being usually a long process.
+* **Comment Maintenance**: Comments have a tendency to get outdated due to their maintenance with every change in code being usually a long process.
 * **Learning Curve for New Developers**: New Go developers will need some time to learn the conventions and best practices regarding GoDoc comments.
-* **Limited Runtime Impact**: Like JSDoc, GoDoc doesn’t impact the code’s runtime behavior. Missing or incorrect comments won't raise errors, which can lead to gaps in documentation.
+* **Limited Runtime Impact**: GoDoc doesn’t impact the code’s runtime behavior. Missing or incorrect comments won't raise errors, which can lead to gaps in documentation.
 
 Overall, GoDoc is an easy-to-use tool that is integrated with the Go ecosystem and, therefore, a standard way of effectively documenting Go code.
 
