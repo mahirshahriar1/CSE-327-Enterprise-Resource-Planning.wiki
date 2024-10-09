@@ -16,7 +16,7 @@
 - Our project involves creating a web-based Enterprise Resource Planning (ERP) site.
 - Golang will be the chosen programming language for backend development.
 - PostgreSQL is selected as the database management system.
-- React.js will be used for the frontend framework.
+- HTML, Vanilla CSS and JS will be used for the frontend.
 
 ### Actions:
 - Create a Trello Board.
