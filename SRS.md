@@ -119,8 +119,8 @@ Operating environment for the ERP System is as listed below.
 - Regular maintenance and updates will occur without significant system downtime.
 
 ---
-
-## Functional Requirements
+# 3. Requirements
+## 3.1 Functional Requirements
 
 **1. Sign Up:**  
 
@@ -293,7 +293,7 @@ Operating environment for the ERP System is as listed below.
 
 
 
-## Non-Functional Requirements
+## 3.2 Non-Functional Requirements
 
 **1. Performance Requirement**
 - Response to any user interactions should be completed within 3 seconds.
