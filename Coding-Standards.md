@@ -9,17 +9,19 @@
 
 ### 1. Project Structure
 We follow a clear, organized project structure to maintain modularity and scalability:
-- **`/controllers`**: Houses all the controller logic for handling requests and responses.
-- **`/models`**: Contains the database schema and business logic.
-- **`/views`**: Stores HTML templates (if using server-side rendering).
-- **`/services`**: Service-layer logic that connects controllers to models.
-- **`/config`**: Configuration files (e.g., environment settings, database URLs).
-- **`/routes`**: Routing logic to map URLs to controllers.
-- **`/middlewares`**: Custom middleware for request handling, validation, and authentication.
+
+- **`/db`**: Contains migration files and database-related scripts.
+- **`/handlers`**: Houses all the handler logic for handling requests and responses.
+- **`/middleware`**: Custom middleware for request handling, validation, and authentication.
+- **`/models`**: Contains types and interfaces along with the database schema and business logic.
+- **`/routes`**: Routing logic to map URLs to handlers.
+- **`/test`**: Unit tests and integration tests for the application.
 - **`/utils`**: Helper functions, constants, and reusable utilities.
+- **`main.go`**: The entry point of the application.
+
 
 ### 2. Code Style
-- **Use `gofmt`:** Enforce consistent formatting using `gofmt`. Integrate it into your development workflow to auto-format code on save.
+- **Use `gofmt`:** Enforce consistent formatting using `gofmt`. 
 - **Function Naming:** Use `PascalCase` for public functions and `camelCase` for private ones.
 - **Struct Naming:** Use `PascalCase` for struct types and abbreviations (e.g., `type CustomerInfo struct`).
 - **Prefer Short Names:** Golang encourages concise naming, but names should remain descriptive. Avoid one-letter variables unless in very short contexts (e.g., loops).
@@ -46,10 +48,6 @@ We follow a clear, organized project structure to maintain modularity and scalab
 ### 5. Concurrency
 - Use Goroutines and channels carefully to avoid race conditions. Always use Go's `sync` package for synchronization needs (e.g., `WaitGroup`, `Mutex`).
 - Avoid global state as much as possible. Prefer dependency injection to pass around instances.
-
-### 6. Logging
-- Use a structured logger like `logrus` or `zap` for all logging. Ensure logs are JSON structured for easier parsing in production environments.
-- Log at appropriate levels (`info`, `debug`, `error`, etc.).
 
 ---
 
@@ -149,9 +147,9 @@ Ensuring robust and reliable functionality is essential. Testing in both backend
 
 ### 1.1 Unit Testing
 
-- **Objective**: Validate each module (e.g., models, controllers, services) to confirm they perform as expected.
+- **Objective**: Validate each module to confirm they perform as expected.
 - **Structure**: 
-  - Place unit tests alongside their respective modules.
+  - Place unit tests in a tests folder
   - Use the `_test.go` suffix for Go test files to differentiate them from production code.
 
 - Example:
@@ -169,10 +167,8 @@ Ensuring robust and reliable functionality is essential. Testing in both backend
 - **Framework**: Use Golang’s `testing` package for comprehensive backend tests.
 - **Naming Conventions**: Name test files to correspond with the modules being tested (e.g., `user_service_test.go` for the `UserService` module).
 
-### 1.3 Frontend Testing
-
-- **Framework**: Utilize Jest for unit tests in JavaScript to validate frontend logic.
-- **File Organization**: Structure test files similarly to their corresponding components (e.g., `UserList.test.js` for `UserList.js`).
+### 1.3 API Testing
+- **Tool**: Postman
 
 ## Version Control
 
@@ -202,17 +198,13 @@ Adopting a clear and consistent commit message format enhances collaboration and
 2. **Branching Strategy**: Adopt a branching strategy such as Git Flow or Feature Branching. Use branches to develop features, fix bugs, or experiment without affecting the main codebase.
 
    - **Main Branch (main/master)**: Always maintain a stable version of the code.
-   - **Feature Branches**: Create a new branch for each feature or bug fix, merging it back into the main branch only after thorough testing.
+   - **Individual Branches**: Create a new branch for every teammate.
 
 3. **Pull Requests (PR)**: Use pull requests to facilitate code reviews before merging changes into the main branch. This encourages collaboration and helps catch potential issues early.
 
-4. **Tagging Releases**: Use tags to mark significant points in your repository's history, such as releases or major milestones. Tags provide a simple way to reference specific versions of your code.
 
 5. **Conflict Resolution**: When conflicts arise, communicate with team members to resolve them collaboratively. Use tools like `git diff` to understand changes and `git merge` to resolve conflicts.
 
-6. **Documentation of Changes**: Consider maintaining a `CHANGELOG.md` file to document changes between releases. This helps stakeholders understand what has changed in each version.
-
-7. **Backup and Security**: Regularly push code to a remote repository (e.g., GitHub, GitLab, Bitbucket) to ensure your work is backed up and accessible. Use proper access controls to maintain the security of your codebase.
 
 ### Conclusion
 
@@ -301,16 +293,3 @@ Following the coding standards and documentation guidelines outlined in this doc
 - **Thorough Documentation**: Well-documented code and functions provide clarity and facilitate onboarding for new developers.
 - **Effective Testing**: Implementing comprehensive testing strategies ensures the reliability of both the backend and frontend, helping to catch issues early in the development process.
 - **Security Awareness**: Prioritize frontend security to protect user data and maintain the integrity of the application.
-
-
-
-
-
-
-
-
-
-
-
-
-
