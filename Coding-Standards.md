@@ -178,18 +178,24 @@ Version control is essential for managing changes to the ERP system codebase. Us
 
 Adopting a clear and consistent commit message format enhances collaboration and code review processes. For instance, it is common in large organizations to use prefixes to categorize commit types. Here’s a standard format to follow:
 
+# Commit Message Prefixes
+
 - **[ADD]**: Use this prefix when adding new features or functionality.
 - **[DEL]**: Use this prefix when removing functionality or files.
 - **[FIX]**: Use this prefix for bug fixes.
 - **[REF]**: Use this prefix for refactoring code without changing functionality.
 - **[DOC]**: Use this prefix when updating documentation.
+- **[UPD]**: Use this prefix for updates that modify existing functionality without adding or removing features.
 
-### Example Commit Messages
+## Example Commit Messages
+
 - `[ADD] Implement user authentication`
 - `[DEL] Remove deprecated API endpoint`
 - `[FIX] Resolve race condition in data processing`
 - `[REF] Refactor invoice generation logic for clarity`
 - `[DOC] Update README with installation instructions`
+- `[UPD] Improve validation logic for form inputs`
+
 
 ### Best Practices for Version Control
 
