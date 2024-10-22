@@ -33,5 +33,5 @@
 | Meeting Agenda 1                | SK                       | 02-10-2024   |
 | Meeting Minute 1                | THW                       | 02-10-2024   |
 | Finding a suitable Coding Standard |    SK, THW            | 02-10-2024   |
-| SRS                             |      TK, TWH, MS, SK              | 30-09-2024   |
+| SRS                             |      TK, THW, MS, SK              | 30-09-2024   |
 | Documentation TOOL              |        MS, TK         | 02-10-2024   |
