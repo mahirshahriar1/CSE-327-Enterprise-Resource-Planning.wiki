@@ -27,40 +27,40 @@ For a comprehensive guide on generating GoDoc documentation, you can refer to [t
 This section covers specific files and code snippets demonstrating how GoDoc is applied across different modules of the ERP project:
 
 - **main.go**: The main entry point for the application, setting up routing and server configuration.  
-  ![Main.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F58cc555d-6d3e-4689-9868-eb41cdac0fa0.jpg?alt=media&token=444dee69-54b6-4550-95dc-9827d4d34fe0))
+  ![Main.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F58cc555d-6d3e-4689-9868-eb41cdac0fa0.jpg?alt=media&token=444dee69-54b6-4550-95dc-9827d4d34fe0)
 
 - **routes.go**: Defines routes for various modules in the ERP, including inventory, accounting, and human resources.  
-  ![routes.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fba04fe43-55b3-4ea4-af02-f1631e4da3b7.jpg?alt=media&token=ea5dbf53-fbf9-480d-b5d1-3be99dc0913e))
+  ![routes.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fba04fe43-55b3-4ea4-af02-f1631e4da3b7.jpg?alt=media&token=ea5dbf53-fbf9-480d-b5d1-3be99dc0913e)
 
 - **controllers.go**: The controllers in this ERP system implement the core functionality of each module, such as authentication, user management, inventory, accounting, and human resources.  
-  ![user_controller.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Feb681809-e805-4d66-ae1e-ade1b8747f92.jpg?alt=media&token=61658983-9744-454e-9ccb-3d095835640a))
-![auth_controller.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F411fa19d-c01f-4008-b0fd-a7631067ef37.jpg?alt=media&token=d95b8735-4b95-4450-8796-ab8aa6da7742))
+  ![user_controller.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Feb681809-e805-4d66-ae1e-ade1b8747f92.jpg?alt=media&token=61658983-9744-454e-9ccb-3d095835640a)
+![auth_controller.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F411fa19d-c01f-4008-b0fd-a7631067ef37.jpg?alt=media&token=d95b8735-4b95-4450-8796-ab8aa6da7742)
 
 ---
 
 ## Produced Documentation
 
 - **main.go**  
-  ![Main.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F0b3c8340-f54e-45b1-82a0-6f31be740d40.jpg?alt=media&token=fc96a376-b3d6-456c-bcb3-3e5703c84558))
+  ![Main.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F0b3c8340-f54e-45b1-82a0-6f31be740d40.jpg?alt=media&token=fc96a376-b3d6-456c-bcb3-3e5703c84558)
 
 - **routes.go**  
-  ![routes.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F4d95ccae-c84a-480f-9633-3f06332e39db.jpg?alt=media&token=b921ceda-c0fc-4b3c-915b-0e7e1b9fb67c))
+  ![routes.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F4d95ccae-c84a-480f-9633-3f06332e39db.jpg?alt=media&token=b921ceda-c0fc-4b3c-915b-0e7e1b9fb67c)
 
 - **Controllers**  
-  ![controllers.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F510f43e7-19be-42b4-be9d-a7bd5b0a2495.jpg?alt=media&token=cd87d3d3-5011-408f-8265-97ff10ad52e0))
+  ![controllers.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F510f43e7-19be-42b4-be9d-a7bd5b0a2495.jpg?alt=media&token=cd87d3d3-5011-408f-8265-97ff10ad52e0)
 
 ### Test Files Documentation
 
 - **auth_controller_test.go**  
-  ![auth_controller_test.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F74b2d7dd-f7f1-4fcd-8cb7-c64ff9872f96.jpg?alt=media&token=7f0a7955-16bb-4c53-adad-debd2e0042bf))
+  ![auth_controller_test.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F74b2d7dd-f7f1-4fcd-8cb7-c64ff9872f96.jpg?alt=media&token=7f0a7955-16bb-4c53-adad-debd2e0042bf)
 
 - **user_controller_test.go**  
-  ![user_controller_test.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F57778764-eebb-4f45-8e58-25f06402e0c1.jpg?alt=media&token=5f4a5c87-4768-4f3a-a678-4a073c084f15))
+  ![user_controller_test.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F57778764-eebb-4f45-8e58-25f06402e0c1.jpg?alt=media&token=5f4a5c87-4768-4f3a-a678-4a073c084f15)
 
 ---
 
 ## Output 
-![outout Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fcc110dd6-ceff-494d-bcfd-d83c9b0797fd.jpg?alt=media&token=bfdc9dff-1182-42f9-928c-bc8779c1d0e7))
+![outout Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fcc110dd6-ceff-494d-bcfd-d83c9b0797fd.jpg?alt=media&token=bfdc9dff-1182-42f9-928c-bc8779c1d0e7)
 
 ---
 
