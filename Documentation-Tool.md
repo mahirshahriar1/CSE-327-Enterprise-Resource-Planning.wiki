@@ -1,3 +1,4 @@
+
 # GoDoc Documentation for ERP Project
 *Author: Sharjil Khan*  
 *Date: 02/11/2024*
@@ -9,6 +10,28 @@
 GoDoc is an open-source documentation generation tool tailored specifically for Go (Golang) projects. It automatically extracts comments embedded within Go code to produce accessible, web-based documentation. This ensures the documentation stays in sync with the code, as updates to comments are instantly reflected in the generated documentation. GoDoc’s minimalistic style and integration with the Go ecosystem make it an excellent choice for providing clear, structured, and navigable documentation.
 
 ---
+
+## GoDoc Setup Instructions
+
+To generate and view GoDoc documentation for your ERP project, follow these steps:
+
+1. **Navigate to Your Project Directory**  
+   Open your terminal and move into the directory where your ERP project files are located.
+   ```bash
+   cd /path/to/your/project
+2. **Install the GoDoc Package**  
+   ```bash
+   go install golang.org/x/tools/cmd/godoc@latest
+3. **Start the GoDoc Server**  
+   ```bash
+   godoc -http=:8080
+3. **Access the Documentation**  
+   Open a browser and navigate to http://localhost:8080 to view your project’s documentation.
+
+
+   
+---
+
 
 ## Installation
 
@@ -57,10 +80,6 @@ This section covers specific files and code snippets demonstrating how GoDoc is 
 - **user_controller_test.go**  
   ![user_controller_test.go Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2F57778764-eebb-4f45-8e58-25f06402e0c1.jpg?alt=media&token=5f4a5c87-4768-4f3a-a678-4a073c084f15)
 
----
-
-## Output 
-![outout Documentation](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fcc110dd6-ceff-494d-bcfd-d83c9b0797fd.jpg?alt=media&token=bfdc9dff-1182-42f9-928c-bc8779c1d0e7)
 
 ---
 
