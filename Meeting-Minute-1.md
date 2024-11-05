@@ -1,4 +1,4 @@
-# Meeting Minute 01
+
 
 ### Date/Location
 - **Date:** 2nd October 2024
