@@ -1,6 +1,6 @@
 # Meeting Minute 02
 
-**Date/Location**  
+###Date/Location  
 **Date:** 6th November 2024  
 **Location:** Online Discord meeting  
 **Start Time:** 02:00 AM  
@@ -8,7 +8,7 @@
 
 ---
 
-**Attendees:**  
+### Attendees:  
 - Tanvir Ahmed Khan (TK)  
 - Tahsinul Haque Wrudra (THW)  
 - Mahir Shahriar Tamim (MST)  
