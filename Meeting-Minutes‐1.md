@@ -9,7 +9,7 @@
 ### Attendees:
 - Tanvir Ahmed Khan (TK)
 - Tahsinul Haque Wrudra (THW)
-- Mahir Shahriar Tamim (MS)
+- Mahir Shahriar Tamim (MST)
 - Sharjil Khan (SK)
 
 ### Decisions:
@@ -28,10 +28,10 @@
 | Actions                        | Allocated Team Member(s) | Deadline     |
 | -------------------------------| ------------------------ | ------------ |
 | Create a Trello Board           | THW                       | 23-09-2024   |
-| Create a GitHub Repository      | MS                       | 30-09-2024   |
+| Create a GitHub Repository      | MST                       | 30-09-2024   |
 | Create a Discord Channel        | THW                       | 19-09-2024   |
 | Meeting Agenda 1                | SK                       | 02-10-2024   |
 | Meeting Minute 1                | THW                       | 02-10-2024   |
 | Finding a suitable Coding Standard |    SK, THW            | 02-10-2024   |
-| SRS                             |      TK, THW, MS, SK              | 30-09-2024   |
-| Documentation TOOL              |        MS, TK         | 02-10-2024   |
+| SRS                             |      TK, THW, MST, SK              | 30-09-2024   |
+| Documentation TOOL              |        MST, TK         | 02-10-2024   |
