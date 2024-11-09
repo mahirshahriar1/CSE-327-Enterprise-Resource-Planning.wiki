@@ -1,6 +1,6 @@
 # Meeting Agenda - 3
  
-**Date:** 8 November 2024  
+**Date:** 9 November 2024  
 **Time:** 03:00 PM  
 **Location:** Discord
  
