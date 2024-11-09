@@ -1,5 +1,5 @@
 ### Date/Location:  
-**Date:** 8th November 2024  
+**Date:** 9th November 2024  
 **Location:** Online Discord meeting  
 **Start Time:** 03:00 PM  
 **End Time:** 03:45 PM  
@@ -33,11 +33,11 @@
 
 | **Actions**                          | **Allocated Team Member(s)** | **Deadline**      |
 |--------------------------------------|------------------------------|-------------------|
-| Develop detailed sprint plan         | TK, MST                      | 09-11-2024       |
-| Schedule and organize scrum meetings | MST                          | 09-11-2024       |
-| Set up training sessions for Postman | SK                           | 10-11-2024       |
-| Create project timeline document     | TK, THW                      | 09-11-2024       |
-| Share Git Bash tutorial resources    | TK                          | 10-11-2024       |
+| Develop detailed sprint plan         | TK, MST                      | 10-11-2024       |
+| Schedule and organize scrum meetings | MST                          | 10-11-2024       |
+| Set up training sessions for Postman | SK                           | 11-11-2024       |
+| Create project timeline document     | TK, THW                      | 10-11-2024       |
+| Share Git Bash tutorial resources    | TK                          | 11-11-2024       |
 
 ---
 
