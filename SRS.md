@@ -310,15 +310,8 @@ Operating environment for the ERP System is as listed below.
      - When viewing a customer’s order history, I should see details for each transaction, including order date, items purchased, total amount, and order status. I should be able to click on each order to view comprehensive details.
      - If I attempt to update the contact information to an invalid format (e.g., incorrect email or phone number format), the system should display an error message and prevent saving until the information is corrected.
      - When searching for a customer, I should have options to filter by criteria such as name, Customer ID, or contact information. The results should update dynamically based on the search criteria.
-     - If I perform a bulk deletion of multiple customer records, the system should confirm the action for each customer and check for any dependencies before allowing deletion.
      - The system should log each action taken on a customer profile, such as creation, updates, or deletion, and allow authorized users to view this action history.
-     - When updating sensitive information, such as a customer’s membership status or loyalty points, the system should prompt a confirmation to ensure the changes are intentional.
-     - If I attempt to add a customer profile without an order history, the system should allow it, but if there’s an attempt to delete a customer without any orders, it should prompt to confirm if I want to remove this record permanently.
      - If I try to access restricted customer information or perform an unauthorized action (e.g., deleting a customer without permission), the system should display an access error message and prevent the action.
-     - I should receive a confirmation message every time a new customer is added successfully, a profile is updated, or a deletion is completed, summarizing the action taken.
-     - If I make changes to an order within a customer's profile, such as adjusting the order status or total amount, the system should prompt for confirmation and require a reason for the adjustment, which is then logged for future reference.
-     - When viewing communication history within a customer profile, I should be able to see the type of communication (e.g., email, phone call, SMS), date, and content summary, with a confirmation option to archive or delete individual records.
-     - When archiving a customer instead of deleting them, the system should prompt a confirmation and explain that archiving will restrict their profile from appearing in standard searches but retain their data for record-keeping.
      - If the system encounters an error while processing customer data (e.g., database issue), it should display an error message and provide options for troubleshooting or retrying the action.
 
 13. **Invoice Generation**  
@@ -333,13 +326,8 @@ Operating environment for the ERP System is as listed below.
      - If I try to make an invoice for an incomplete or unpaid sales order, the system restricts the action and provides an error message explaining the reason.
      - The system should display a preview of the invoice before finalization, allowing me to verify the details visually.
      - If I attempt to make multiple invoices for the same sales order, the system should prompt a warning and prevent duplicate invoices unless specifically allowed for adjustments.
-     - I should be able to select and apply different tax rates or exemptions based on customer location or order type within the invoice template.
      - When generating the PDF or electronic invoice, the system should ensure all fields, including customer information, item details, totals, and payment terms, are formatted correctly.
-     - I should have an option to send the finalized invoice directly to the customer’s email from within the system, with a customizable email message template.
      - The system should allow me to set a due date and payment terms (e.g., Net 30, COD) on the invoice, and display these terms clearly in the generated PDF.
-     - The system should log the invoice creation date and any modifications made, allowing for an audit trail in case of future disputes or adjustments.
-     - If I attempt to generate an invoice in a currency different from the customer’s preferred currency, the system should provide a warning and suggest a currency conversion if applicable.
-     - If the total amount in the invoice is below a minimum threshold or exceeds a set limit, the system should prompt a confirmation before finalizing to ensure accuracy.
      - I should be able to apply partial payments to the invoice if required, with the system updating the outstanding balance and storing payment history.
      - If I cancel or delete an invoice after it has been generated, the system should prompt me for confirmation and record the action in the customer’s order history with the cancellation reason.
      - When finalizing the invoice, the system should validate that all mandatory fields (e.g., customer address, item descriptions, tax rates) are completed; if any fields are missing, the system should provide error messages and prevent finalization.
