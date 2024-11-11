@@ -122,7 +122,7 @@ Operating environment for the ERP System is as listed below.
 # 3. Requirements
 ## 3.1 Functional Requirements
 
-1. **Sign Up:**
+1. **Signing Up:**
    - **As an admin**, I want to create user accounts and assign roles  
      **so that,** users can access relevant features based on their department and responsibilities.  
    - **Confirmation:**
@@ -140,7 +140,7 @@ Operating environment for the ERP System is as listed below.
      - If the password entered does not meet the required strength (e.g., minimum characters, a mix of letters and numbers), the system will show a password strength warning and prevent the account from being created until the requirements are met.
      - If the user has a role that conflicts with the department (e.g., Sales role in HR department), the system will warn the admin and suggest assigning a suitable department for that role.
 
-2. **Log In:**
+2. **Logging In:**
    - **As a user**, I want to log in to my account  
      **so that,** I can access the modules and features assigned to my role.  
    - **Confirmation:**
@@ -158,7 +158,7 @@ Operating environment for the ERP System is as listed below.
      - If the "Forget Password" option is selected, the system will prompt the user to enter the registered email address, then send a password reset link to the email if it matches an existing user.
      - If I try to log in with incomplete or empty username/password fields, the system will highlight the fields and prompt me to enter both username and password before attempting to log in again.
 
-3. **Access Role-Based Dashboard**  
+3. **Accessing Role-Based Dashboard**  
    - **User Story:**  
      As a user, I want to access my dashboard based on my role (e.g., Admin, Sales Representative, Accountant, HR Manager) so that I can view and manage my tasks and responsibilities.  
    - **Confirmation:**  
@@ -170,7 +170,7 @@ Operating environment for the ERP System is as listed below.
      - If a user tries to access a section not assigned to their role, the system denies access and displays a message: “You do not have permission to access this section.” An option to “Request Access” is provided, which notifies an Admin for approval.
      - If the dashboard fails to load data, the system attempts to reload up to three times and, if unsuccessful, notifies the user to try again later.
 
-4. **Manage General Ledger**  
+4. **Managing General Ledger**  
    - **User Story:**  
      As a user, I want to check all my financial transactions by account type (revenue, expenses, assets, liabilities) so that I can have a detailed analysis of my business’s financial condition.  
    - **Confirmation:**  
@@ -182,7 +182,7 @@ Operating environment for the ERP System is as listed below.
      - The system prevents transactions with invalid account types and displays a list of valid options if an invalid entry is detected.
      - If the user enters a future date for a past transaction, the system prompts them to confirm the date.
 
-5. **Manage Accounts Payable**  
+5. **Managing Accounts Payable**  
    - **User Story:**  
      As a user, I want to manage my outstanding bills and payments so that I can track my business’s liabilities and avoid late payments.  
    - **Confirmation:**  
@@ -193,7 +193,7 @@ Operating environment for the ERP System is as listed below.
      - If any required bill details (e.g., due date, supplier) are missing, the system prompts the user to enter the missing information.
      - The system prevents submission of bills with due dates that are in the past and prompts the user to confirm the date.
 
-6. **Manage Accounts Receivable**  
+6. **Managing Accounts Receivable**  
    - **User Story:**  
      As a user, I want to manage my customer payments efficiently so that I can ensure my business receives all due payments on time.  
    - **Confirmation:**  
@@ -206,7 +206,7 @@ Operating environment for the ERP System is as listed below.
      - The system displays a message if an invoice with the same invoice number already exists and prevents duplicate entries.
      - The system prompts the user to confirm if an incorrect due date is detected (e.g., a due date before the invoice date).
 
-7. **Generate Financial Reports**  
+7. **Generating Financial Reports**  
    - **User Story:**  
      As a user, I want to generate financial reports automatically so that I can check my company’s profit and loss at any time.  
    - **Confirmation:**  
