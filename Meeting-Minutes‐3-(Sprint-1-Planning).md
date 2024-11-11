@@ -16,8 +16,7 @@
 
 ### Decisions:
 1. The project will be divided into sprints, each lasting one week, with a total of three sprints planned for the next three weeks.
-2. Scrum meetings will be conducted daily at 02:00 PM, with a focus on discussing progress, challenges, and upcoming tasks.
-3. An additional Scrum meeting time was decided: 11:00 PM every day.
+2. Scrum meetings will be conducted daily at 11:00 PM every day, with a focus on discussing progress, challenges, and upcoming tasks.
 4. MST was appointed as the Scrum Master.
 5. Scrum Team members: TK, THW, MST, SK.
 6. The project timeline was finalized, ensuring major deliverables align with sprint goals.
