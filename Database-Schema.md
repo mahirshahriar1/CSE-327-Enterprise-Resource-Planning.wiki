@@ -1,0 +1,1 @@
+![DB Schema](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2FDb_Schema.jpg?alt=media&token=cfd8ade2-4b80-4e6f-9b8d-ca16bfdbf372)
