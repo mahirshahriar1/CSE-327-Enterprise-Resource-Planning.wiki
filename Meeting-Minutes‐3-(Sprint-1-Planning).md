@@ -23,6 +23,7 @@
 7. All team members will dedicate time to learn and practice using Postman and Golang for backend development to ensure efficient API testing and development.
 8. The team will ensure proficiency with Git Bash for version control and collaboration.
 9. Decided to create a separate Git branch for each team member, named after them, to streamline version control.
+10. We have decided to create a Product Backlog and Sprint Backlog in Trello.
 
 ---
 
