@@ -10,6 +10,8 @@ In Sprint 1, our primary focus will be to work on a specific feature outlined in
 - Implement one feature as specified in the SRS.
 - Set up and maintain high standards for code structure and documentation.
 - Establish foundational elements (e.g., database schema, dummy frontend) to support feature development and testing.
+- Product Backlog and Sprint Backlog in Trello.
+
 
 ## Tasks
 
