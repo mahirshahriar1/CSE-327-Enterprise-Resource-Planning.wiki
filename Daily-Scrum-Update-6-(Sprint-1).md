@@ -9,7 +9,7 @@
 
 ### Frequency & Meeting Length
 - **Frequency:** Daily
-- **Meeting Length:** 15 minutes
+- **Meeting Length:** 35 minutes
 
 ### Daily Task Progress
 
