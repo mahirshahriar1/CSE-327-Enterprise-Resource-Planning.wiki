@@ -2,7 +2,11 @@
 
 This wiki contains comprehensive details on how the **Enterprise Resource Planning (ERP)** project was completed. Here, you'll find documentation on the entire process, from system requirements to implementation.
 
-![Project Overview](https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fhome_page.webp?alt=media&token=598cd44e-b6e1-4ede-93d6-17207d10e78e)
+<p align="center">
+  <img src="https://firebasestorage.googleapis.com/v0/b/nsucpc-97cd3.appspot.com/o/wiki%2Fhome_page.webp?alt=media&token=598cd44e-b6e1-4ede-93d6-17207d10e78e" alt="Project Overview" width="600" />
+</p>
+
+
 
 ## Key Sections of the Wiki:
 - **Software Requirements Specification (SRS)**: Detailed information on the functional and non-functional requirements of the ERP system.
