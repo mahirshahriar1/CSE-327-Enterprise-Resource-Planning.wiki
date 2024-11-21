@@ -17,5 +17,5 @@
 2. **SK:** Finished working on UpdateInvoice.
 3. **TAK:** Member sick.
 4. **THW:** Finished working on CalculateWorkingHours function on attendance handlers.
-THW: Finished working on CalculateWorkingHours function on attendance handlers.
+
 
