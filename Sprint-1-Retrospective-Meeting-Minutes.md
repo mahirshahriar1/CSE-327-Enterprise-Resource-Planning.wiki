@@ -28,5 +28,5 @@
 * Gained experience in Golang, database schema design, and working with PostgreSQL.  
 * Acquired hands-on experience with GitHub branches and version control.  
 * Familiarized with Trello for tracking progress and managing tasks efficiently.  
-* Explored documentation tools like Sphinx, JavaDoc, and JSDoc.  
+* Explored documentation tools like Godoc.  
 * Learned effective database management, model separation, and interface usage.  
